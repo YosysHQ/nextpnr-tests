@@ -1,0 +1,3 @@
+read_verilog testcase.v
+hierarchy -check -top top
+write_json testcase.json
